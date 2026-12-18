@@ -1,0 +1,18 @@
+package com.library.gui.components;
+
+import javax.swing.table.DefaultTableModel;
+
+/**
+ * Read-only DefaultTableModel preventing direct inline cell editing in JTable views.
+ */
+public class NonEditableTableModel extends DefaultTableModel {
+
+    public NonEditableTableModel(Object[] columnNames, int rowCount) {
+        super(columnNames, rowCount);
+    }
+
+    @Override
+    public boolean isCellEditable(int row, int column) {
+        return false;
+    }
+}

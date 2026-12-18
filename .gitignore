@@ -1,0 +1,45 @@
+# IDE project files
+.idea/
+*.iml
+### Secrets & Environment ###
+.env
+.env.*
+!.env.example
+
+### Compiled Output & Binaries ###
+out/
+bin/
+*.class
+*.log
+
+### IntelliJ IDEA ###
+.idea/workspace.xml
+.idea/shelf/
+.idea/tasks.xml
+.idea/usage.statistics.xml
+.idea/dictionaries/
+out/
+
+### Eclipse ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+### VS Code ###
+.vscode/
+
+### OS Generated ###
+.DS_Store
+Thumbs.db
+desktop.ini
